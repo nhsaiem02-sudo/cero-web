@@ -14,6 +14,9 @@
 # A wildcard would also catch google7aa936a6fd430f8b.html, which must not move.
 /index.html / 301
 /portfolio.html /portfolio 301
+/work-automation.html /work-automation 301
+/work-commercial.html /work-commercial 301
+/work-websites.html /work-websites 301
 /ai-automation.html /ai-automation 301
 /ai-receptionist.html /ai-receptionist 301
 /website-chatbot.html /website-chatbot 301

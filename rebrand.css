@@ -1,0 +1,49 @@
+.page-bg {
+  background: radial-gradient(ellipse at 94% 12%, #315384, transparent 56%),
+              linear-gradient(155deg,#172c53,#101c39 58%,#090f21);
+}
+.page-bg__veins {filter: grayscale(1) brightness(1.6); opacity:.24}
+#problem {--sun:#f5cb79; color:#fff}
+#problem .container {position:relative;max-width:1160px}
+#problem .container::before {
+  content:"";position:absolute;right:12%;top:30px;
+  width:clamp(80px,8vw,114px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 65% 32%,#c58c3430 8%,transparent 9%),
+    radial-gradient(circle at 35% 65%,#c58c342b 13%,transparent 14%),
+    linear-gradient(130deg,#ffe39d,#eab153);
+  box-shadow:0 0 26px #ffda8370,0 0 90px #ffd67755;
+}
+#problem .sec-title {text-wrap:balance}
+#problem .sec-title span,.answer p:first-child {color:var(--sun)}
+#problem .sec-sub {color:#d5deef}
+.dilemmas {display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.paper {
+  position:relative;height:100%;padding:clamp(28px,3.4vw,48px);
+  background:#faf6eb;color:#111b30;border-radius:22px;
+  box-shadow:0 14px 32px #050d2238;
+}
+.paper::after {
+  content:"";position:absolute;inset:8px;border:1px solid #15203a66;
+  border-radius:15px;pointer-events:none;mix-blend-mode:multiply;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.52' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E");
+}
+.paper--gold {background:linear-gradient(125deg,#ffdb87,#eab85d)}
+.paper b {display:block;font:800 clamp(38px,4vw,54px)/1 var(--f-head);letter-spacing:-.06em}
+.paper h3 {font-size:clamp(25px,3vw,36px);margin:24px 0;color:inherit;letter-spacing:-.04em}
+.paper span {position:relative;white-space:nowrap}
+.paper svg {position:absolute;left:0;bottom:-5%;width:100%;height:25%;transform-origin:left}
+.paper i {position:absolute;font:normal .72em/1 sans-serif;left:100%;top:-.25em}
+.paper p {font-size:clamp(16px,1.5vw,18px);line-height:1.55;margin:0}
+.answer {margin-top:clamp(50px,6vw,82px);text-align:center}
+.answer p:first-child {font-weight:600;margin-bottom:14px}
+.answer .sec-sub {margin:auto;text-wrap:balance}
+@media(max-width:1000px){#problem .container::before{display:none}}
+@media(max-width:760px){.dilemmas{grid-template-columns:1fr;gap:18px}}
+@media(prefers-reduced-motion:no-preference){
+  .is-in .paper svg {animation:ink .65s .45s backwards}
+  .is-in .paper i {animation:glint .7s .65s backwards}
+  .paper {transition:transform .25s}
+  @media(hover:hover){.paper:hover{transform:translateY(-4px)}}
+}
+@keyframes ink {from{transform:scaleX(0)}}
+@keyframes glint {from{transform:scale(0) rotate(-45deg)}65%{transform:scale(1.22)}}

@@ -1,0 +1,27 @@
+@media (prefers-reduced-motion: no-preference) {
+  main :is(h1,h2) .rise-word {display:inline-block}
+  #problem .sec-title .rise-word {color:inherit}
+  .js main :is(h1,h2)[data-reveal] {
+    transform:none;
+    transition:opacity .2s ease;
+  }
+  main :is(h1,h2).is-in .rise-word,
+  .answer.is-in .rise-word {
+    animation:word-rise .48s cubic-bezier(.2,.75,.2,1) calc(var(--order) * 46ms) backwards;
+  }
+  .pitch h1.is-in em .rise-word {
+    animation-delay:calc(.08s + var(--order) * 46ms);
+  }
+  .pitch h1.is-in svg {
+    transform-origin:left;
+    animation:draw-stroke .48s .5s cubic-bezier(.22,.8,.32,1) backwards;
+  }
+  #contact .is-in .gold-text .rise-word {
+    animation-delay:calc(.12s + var(--order) * 46ms);
+  }
+}
+@keyframes word-rise {
+  from {opacity:0;transform:translateY(.32em)}
+  to {opacity:1;transform:translateY(0)}
+}
+@keyframes draw-stroke {from{transform:scaleX(0)}}

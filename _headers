@@ -31,6 +31,24 @@
 /portfolio.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/work-automation
+  Cache-Control: public, max-age=0, must-revalidate
+
+/work-automation.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/work-commercial
+  Cache-Control: public, max-age=0, must-revalidate
+
+/work-commercial.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/work-websites
+  Cache-Control: public, max-age=0, must-revalidate
+
+/work-websites.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai-automation
   Cache-Control: public, max-age=0, must-revalidate
 

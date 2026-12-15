@@ -1,0 +1,15 @@
+#contact .cta__sub{max-width:36ch;text-wrap:balance}
+#contact .cta__actions a{font-size:clamp(14px,1.4vw,17px);padding-inline:clamp(16px,3vw,34px)}
+@media(min-width:901px){
+  #contact .container{padding-right:min(38vw,430px)}
+  #contact .eyebrow{justify-content:flex-start}
+}
+.footer{padding-top:28px}
+.footer__inner{grid-template-columns:auto 1fr auto;align-items:center;padding-bottom:28px}
+.footer__nav{flex-direction:row;justify-content:center;gap:12px 28px;flex-wrap:wrap}
+.footer__nav a{white-space:nowrap}
+@media(max-width:800px){
+  .footer__inner{grid-template-columns:1fr;justify-items:center;gap:20px}
+  .footer__nav{column-gap:16px}
+  .footer__bottom{justify-content:center;text-align:center}
+}

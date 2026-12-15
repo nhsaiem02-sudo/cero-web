@@ -32,6 +32,9 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGES = [
     "index.html",
     "portfolio.html",
+    "work-automation.html",
+    "work-commercial.html",
+    "work-websites.html",
     "founder.html",
     "co-founder.html",
     "404.html",

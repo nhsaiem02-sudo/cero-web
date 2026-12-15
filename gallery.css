@@ -1,0 +1,3 @@
+.gallery-links{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:26px}
+.gallery-links a{font-size:14px;font-weight:700;border:1px solid #ffffff40;border-radius:50px;padding:10px 15px}
+.gallery-links a:hover,.gallery-links [aria-current]{background:var(--gold-grad);color:var(--navy-900)}
